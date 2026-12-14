@@ -4,7 +4,7 @@
   "email": "alex@newmonday.pictures",
   "phone": "347.577.2997",
   "about": [
-    "Alex Corn is a director and producer living in New York. He’s been working in film for almost two decades and his experience runs the gamut. Just as comfortable making things for $10k as $1m, he truly believes it’s the passion that matters.",
+    "Alex Corn is a director and producer living in New York. He’s been working in film for almost two decades and his experience runs the gamut. $10k or $1m, same energy. What matters is caring about the work.",
     "He’s also won some awards, if you’re into that kind of thing."
   ],
   "sections": [
@@ -16,7 +16,8 @@
         {
           "title": "Letters and Lines",
           "client": "Smithsonian National Portrait Gallery",
-          "credits": "Artist Kenturah Davis at work on her portrait of Ava DuVernay. Agency: Brunswick Creative. Producer: Talya Davidoff.",
+          "note": "We followed artist Kenturah Davis through her portrait of Ava DuVernay, from the first marks to the finished work.",
+          "credits": "Agency: Brunswick Creative. Producer: Talya Davidoff.",
           "cuts": [
             {
               "vimeo": "883437301",
@@ -31,6 +32,7 @@
         {
           "title": "Can Your Code Do This?",
           "client": "CAT",
+          "note": "CAT had an image problem. People saw a heavy machine maker, when it's closer to a tech company. We made this spot to challenge coders to join the team.",
           "cuts": [
             {
               "vimeo": "884484185",
@@ -44,6 +46,7 @@
         {
           "title": "HyperConnected Networks",
           "client": "PwC",
+          "note": "PwC on what happens when everything is connected.",
           "cuts": [
             {
               "vimeo": "884484152",
@@ -57,6 +60,7 @@
         {
           "title": "myMobility",
           "client": "PwC",
+          "note": "An explainer animation for PwC's myMobility.",
           "cuts": [
             {
               "vimeo": "1019498460",
@@ -70,6 +74,7 @@
         {
           "title": "Risk & Regulatory",
           "client": "PwC",
+          "note": "An explainer animation for PwC's risk and regulatory practice.",
           "cuts": [
             {
               "vimeo": "1019498252",
@@ -83,6 +88,7 @@
         {
           "title": "Our Purpose",
           "client": "Cooper Tires",
+          "note": "The people who make Cooper Tires, on what they're making it for.",
           "cuts": [
             {
               "vimeo": "884483859",
@@ -96,6 +102,7 @@
         {
           "title": "2030 Vision",
           "client": "Genmab",
+          "note": "Where Genmab is headed by 2030, told by the people taking it there.",
           "cuts": [
             {
               "vimeo": "884483282",
@@ -109,6 +116,7 @@
         {
           "title": "Brand Film",
           "client": "Genmab",
+          "note": "Genmab's story, in one film.",
           "cuts": [
             {
               "vimeo": "1059862476",
@@ -122,6 +130,7 @@
         {
           "title": "Build AI That Matters",
           "client": "Amazon",
+          "note": "Two films on the people building AI at Amazon and at Prime Video.",
           "cuts": [
             {
               "label": "At Amazon",
@@ -145,6 +154,7 @@
         {
           "title": "Trey Roger's Story",
           "client": "American College of Surgeons",
+          "note": "Trey's story, from the operating room to life after. For the American College of Surgeons.",
           "cuts": [
             {
               "vimeo": "884484221",
@@ -158,6 +168,7 @@
         {
           "title": "Mark Rouse's Eyes",
           "client": "Surgical Care Coalition",
+          "note": "Mark Rouse's story, told through his eyes. For the Surgical Care Coalition.",
           "cuts": [
             {
               "vimeo": "884484571",
@@ -171,6 +182,7 @@
         {
           "title": "Nicole Watson",
           "client": "American College of Surgeons",
+          "note": "Nicole Watson's story, for the American College of Surgeons.",
           "cuts": [
             {
               "vimeo": "884484431",
@@ -185,6 +197,7 @@
         {
           "title": "Anthem Film",
           "client": "Kellanova",
+          "note": "Who Kellanova is, in about a minute.",
           "cuts": [
             {
               "vimeo": "1019495358",
@@ -198,6 +211,7 @@
         {
           "title": "Leadership Film",
           "client": "AIG",
+          "note": "AIG's leaders, on camera and in their own words.",
           "cuts": [
             {
               "vimeo": "1019496661",
@@ -211,6 +225,7 @@
         {
           "title": "IPO Roadshow Film",
           "client": "AssetMark",
+          "note": "The film AssetMark took to investors before going public.",
           "cuts": [
             {
               "vimeo": "1019495871",
@@ -224,6 +239,7 @@
         {
           "title": "The Age of Prediction",
           "client": "WorldQuant",
+          "note": "WorldQuant on a world that runs on prediction.",
           "cuts": [
             {
               "vimeo": "884483458",
@@ -237,6 +253,7 @@
         {
           "title": "Danny",
           "client": "United Rentals",
+          "note": "A day on the job with Danny, for United Rentals.",
           "cuts": [
             {
               "vimeo": "884483936",
@@ -250,6 +267,7 @@
         {
           "title": "Blair",
           "client": "United Rentals",
+          "note": "A day on the job with Blair, for United Rentals.",
           "cuts": [
             {
               "vimeo": "884484039",
@@ -272,6 +290,7 @@
         {
           "title": "Letters and Lines",
           "client": "Smithsonian National Portrait Gallery",
+          "note": "We followed artist Kenturah Davis through her portrait of Ava DuVernay, from the first marks to the finished work.",
           "credits": "Also directed. Agency: Brunswick Creative.",
           "cuts": [
             {
@@ -287,6 +306,7 @@
         {
           "title": "Build AI That Matters",
           "client": "Amazon",
+          "note": "Two films on the people building AI at Amazon and at Prime Video.",
           "cuts": [
             {
               "label": "At Amazon",
@@ -310,6 +330,7 @@
         {
           "title": "Always a Way: Tricia's Story",
           "client": "Philips",
+          "note": "Tricia's story, for Philips.",
           "cuts": [
             {
               "vimeo": "1019497294",
@@ -323,6 +344,7 @@
         {
           "title": "One Starry Night",
           "client": "LaGuardia Community College / MoMA",
+          "note": "Students from LaGuardia Community College, with MoMA.",
           "cuts": [
             {
               "vimeo": "884482808",
@@ -336,6 +358,7 @@
         {
           "title": "Software Film",
           "client": "Philips",
+          "note": "Philips software, shown through the people who build it.",
           "cuts": [
             {
               "vimeo": "884482625",
@@ -350,6 +373,7 @@
         {
           "title": "The History of Caliber",
           "client": "Caliber",
+          "note": "How Caliber got here, start to finish.",
           "cuts": [
             {
               "vimeo": "884482753",
@@ -364,6 +388,7 @@
         {
           "title": "Winter's Hold",
           "client": "Dir. Ian Voglesong",
+          "note": "A short film directed by Ian Voglesong.",
           "cuts": [
             {
               "vimeo": "228828947",
@@ -377,6 +402,7 @@
         {
           "title": "Poor Old Boy",
           "client": "Short film",
+          "note": "Narrative short, from early on.",
           "cuts": [
             {
               "vimeo": "14361507",
@@ -397,6 +423,7 @@
         {
           "title": "A Different Sky",
           "client": "Textron Aviation",
+          "note": "Textron Aviation's broadcast spot, plus a director's cut.",
           "credits": "Agency: Brunswick Creative. Director: Greg Wilson. DP: Eli Marias. Creative Producer: Alex Corn.",
           "cuts": [
             {
@@ -420,6 +447,7 @@
         {
           "title": "Real Time",
           "client": "Philips Lumify",
+          "note": "Philips Lumify ultrasound, shown in real time.",
           "cuts": [
             {
               "vimeo": "884483121",
@@ -433,6 +461,7 @@
         {
           "title": "United Hands",
           "client": "University of Miami",
+          "note": "A 30-second spot for the University of Miami.",
           "cuts": [
             {
               "vimeo": "887334140",
@@ -446,6 +475,7 @@
         {
           "title": "Making Money Work for the World",
           "client": "BNY",
+          "note": "A minute on BNY and what it does.",
           "cuts": [
             {
               "vimeo": "1019506901",
@@ -459,6 +489,7 @@
         {
           "title": "Leadership Anthem",
           "client": "Kellanova",
+          "note": "Kellanova's leaders, in their own words.",
           "cuts": [
             {
               "vimeo": "1019497072",
@@ -472,6 +503,7 @@
         {
           "title": "Name Reveal",
           "client": "Kellogg's",
+          "note": "The film that introduced Kellanova's new name.",
           "cuts": [
             {
               "vimeo": "1019498065",
@@ -485,6 +517,7 @@
         {
           "title": "We Are Avanos",
           "client": "Avanos",
+          "note": "Who Avanos is, in just over a minute.",
           "cuts": [
             {
               "vimeo": "1019495237",
@@ -498,6 +531,7 @@
         {
           "title": "Bowls of Fruit",
           "client": "FAMSF / de Young",
+          "note": "For the de Young in San Francisco, in the rooms where the work gets made.",
           "cuts": [
             {
               "vimeo": "884483393",
@@ -511,6 +545,7 @@
         {
           "title": "Color",
           "client": "Sony CineAlta",
+          "note": "Made for Sony CineAlta, all about color.",
           "cuts": [
             {
               "vimeo": "228828887",

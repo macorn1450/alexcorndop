@@ -40,6 +40,7 @@
       '<div class="sheet-top"><span class="meta">'+esc(role)+' · '+(i+1)+' / '+n+'</span><button class="btn-text" id="closeBtn" type="button">Close</button></div>'+
       cuts+
       '<h2 id="sheetTitle">'+esc(p.title)+'</h2>'+
+      (p.note?'<p class="note">'+esc(p.note)+'</p>':'')+
       '<dl class="credits"><div><dt>Client</dt><dd>'+esc(p.client)+'</dd></div><div><dt>Role</dt><dd>'+esc(role)+'</dd></div>'+
       (multi?'<div><dt>'+(p.kind==='films'?'Films':'Versions')+'</dt><dd>'+p.cuts.map(function(c){return esc(c.label)+' '+rt(c.seconds)}).join(' · ')+'</dd></div>':'<div><dt>Runtime</dt><dd>'+rt(p.cuts[0].seconds)+'</dd></div>')+
       (p.aspect?'<div><dt>Aspect ratio</dt><dd>'+esc(p.aspect)+'</dd></div>':'')+
