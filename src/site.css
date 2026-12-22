@@ -80,5 +80,8 @@ nav a[aria-current="page"]{color:var(--ink);border-color:var(--ink)}
 
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-block:40px 32px;color:var(--mute);font-size:13px}
 footer a{text-decoration:none}
-.dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--tungsten);margin-right:8px;vertical-align:middle}
+.dot{display:inline-block;width:12px;height:6px;border-radius:6px 6px 0 0;background:var(--tungsten);margin-right:8px;vertical-align:baseline}
+.name .sun{height:.24em;margin-left:.14em;fill:var(--tungsten)}
+.credit{flex-basis:100%;margin-top:12px;padding-top:22px;border-top:1px solid var(--rule);color:var(--ink)}
+.credit .logo{display:block;height:36px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
